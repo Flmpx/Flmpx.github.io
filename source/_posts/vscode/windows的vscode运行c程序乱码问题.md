@@ -22,13 +22,13 @@ updated: 2026-11-23 14:46:00
         "PowerShell": {
             "source": "PowerShell",
             "icon": "terminal-powershell",
-            "args": ["-NoLogo","-NoExit","/c","chcp 65001"]
+            "args": ["-NoLogo", "-NoExit", "-Command", "chcp 65001"]
         },
         "Command Prompt": {
             "path": [
                 "cmd.exe"
             ],
-            "args": ["/k","chcp","65001"],
+            "args": ["/k", "chcp", "65001"],
             "icon": "terminal-cmd"
         },
         "Git Bash": {
